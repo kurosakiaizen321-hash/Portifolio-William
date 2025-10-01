@@ -1,0 +1,89 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: linear-gradient(to right, #1E052C, #383067);
+}
+
+footer{
+    background: linear-gradient(to right, #1E052C, #383067);
+}
+
+h2 {
+    color: #23072F;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+    transform: translateY(-5px);
+    transition: all 1.5s;
+}
+
+
+.hero {
+    background: url('https://blog.xpeducacao.com.br/wp-content/uploads/2022/12/diferenca-entre-sistema-de-informaca-e-analise-e-desenvolvimento-de-sistema.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    /* escurece a imagem para dar contraste ao texto */
+    z-index: 1;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.text-primary{
+    color: #23072F !important;
+}
+
+
+
+footer {
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px 0;
+  }
+
+.btn-primary{
+    background-color: #23072F !important;
+    border-color: #23072F;
+}
+
+.btn-outline-primary{
+    color: #23072F;
+    border-color: #1E052C !important;
+}
+.btn-outline-primary:hover{
+    background-color: #fff;
+    color: #383067 !important;
+}
+
+.btn-primary:hover{
+    background-color: #383067 !important;
+}
+
+.text-justify {
+    text-align: justify !important;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    transition: all 0.3s ease-in-out;
+}
